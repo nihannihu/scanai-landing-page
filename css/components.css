@@ -135,7 +135,56 @@
 }
 
 /* ==========================================================================
-   2. 3-Stage Horizon Architecture (Joined Editorial Columns)
+   2. Operating Theatre Video Showcase (9:16 Full Video)
+   ========================================================================== */
+.video-showcase-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.75fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.video-showcase-copy {
+  max-width: 520px;
+}
+
+.video-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line-subtle);
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.video-frame-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.video-frame {
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 9 / 16;
+  background: #0b1528;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--line-subtle);
+  box-shadow: var(--shadow-frame);
+}
+
+.video-frame video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* ==========================================================================
+   3. 3-Stage Horizon Architecture (Joined Editorial Columns)
    ========================================================================== */
 .horizon-strip {
   display: grid;

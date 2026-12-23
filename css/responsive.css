@@ -9,11 +9,20 @@
   }
 
   .bottleneck-split,
+  .video-showcase-grid,
   .robotics-split,
   .cero-row,
   .contact-grid {
     grid-template-columns: 1fr;
     gap: 32px;
+  }
+
+  .video-showcase-copy {
+    max-width: 100%;
+  }
+
+  .video-frame {
+    max-width: 320px;
   }
 
   .horizon-strip,
